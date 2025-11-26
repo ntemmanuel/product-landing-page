@@ -1,0 +1,225 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #eeeeee;
+  font-family: sans-serif;
+  /* position: relative; */
+}
+
+#nav-bar ul{ 
+  list-style: none;
+  display: flex;
+  justify-content: space-evenly;
+  /* margin-left: 40px; */
+  margin-top: 18px;
+}
+
+#nav-bar ul li{
+  margin-left: 40px;
+}
+
+#header {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 40px;
+  position: fixed;
+  background-color: #eeeeee;
+}
+
+#header-img {
+  width: 30%;
+  margin-left: 20px;
+}
+
+a{
+  text-decoration: none;
+  color: black;
+}
+a:hover{
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.hero-section{
+  /* margin-top: 50px; */
+  /* display: flex; */
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-section h2{
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#email{
+  /* text-align: center; */
+  padding: 5px 0;
+  width: 30%;
+  margin-bottom: 20px;
+  /* height: 5%; */
+}
+
+#submit{
+  border: none;
+  background-color: #e0be38;
+  padding: 10px 20px;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+#submit:hover{
+  background-color: #f1c40f;
+}
+
+#features{
+  margin: 5% 10%;
+  
+}
+
+#features div{
+  padding-bottom: 40px;
+  
+}
+
+#features div h3{
+  font-weight: bold;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.how_it_works{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#pricing{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 50px;
+}
+
+.pricing-container{
+  border: 1px solid black;
+  width: 300px;
+  height: 330px;
+  margin-left: 30px;
+}
+.pricing-container h4{
+  background-color: #DDDDDD;
+  padding: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+.pricing-container .price{
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+.pricing-container h4, .pricing-container p{
+  /* display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column; */
+  text-align: center;
+}
+
+.pricing-container p{
+  line-height: 1.6;
+  padding: 0 10px;
+  font-size: 1.1rem;
+  margin-bottom: 35px;
+}
+
+.one{
+  /* padding: 0 10px; */
+}
+
+
+.pricing-container button{
+  margin-left: 32%;
+  background-color: #F1C40F;
+  padding: 10px 20px;
+  border: none;
+  color: black;
+  font-size: 1.1rem;
+  font-weight: 400;
+  /* margin-bottom: 20px; */
+}
+
+.pricing-container button:hover{
+  background-color:#f4d40f;
+}
+
+.one button{
+  margin-left: 30%;
+}
+
+.footer{
+  background-color: #DDDDDD;
+  display: flex;
+  flex-direction: column;
+  
+  text-align: right;
+  padding: 20px;
+  
+}
+
+footer ul{
+  display: flex;
+  justify-content: right;
+  align-items: right;
+  list-style: none;
+  margin-right: 20px;
+}
+
+.footer ul li{
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+footer p{
+  color: #ada8a8;
+}
+
+@media (max-width: 780px){
+  #header{
+    display: inline-block;
+    /* width: 80%; */
+    text-align: left;?
+  }
+  #header img{
+    width: 50%;
+  }
+  #pricing{
+    display: flex;
+    flex-direction: column;
+    /* padding-bottom: 20px; */
+  }
+  .pricing-container{
+    margin-bottom: 20px;
+  }
+
+  .footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+}
